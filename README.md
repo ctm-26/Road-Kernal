@@ -1,16 +1,12 @@
 # Road Kernel
 
-A **privacy-first iPadOS map cockpit and companion telemetry system** for the roads you actually use.
-
-Road Kernel is not intended to replace Apple Maps. Routing, traffic, and satellite imagery already exist. The project explores the layer a general navigation product does not provide: personally observed road infrastructure, field notes, timing samples, local telemetry, and verifiable exports owned by the person collecting them.
+An iPad field notebook for recording road observations on a map. Add private pins, log timing samples and export a verifiable copy of the data you collect.
 
 ## Project status
 
-**Active prototype.**
+This branch contains the [Swift prototype](RoadKernel/), [unit tests](RoadKernelTests/) and [build instructions](SETUP.md). A full Xcode build and on-device validation are still pending. Treat the prototype as experimental.
 
-The repository contains Swift source, unit tests, XcodeGen configuration, architecture and risk documentation, setup instructions, and operational diagnostics. The project was authored from Linux and still requires full compilation and device validation on a Mac with Xcode.
-
-> Source present does not equal field-ready. Until the Xcode and on-device validation gates pass, treat this as an engineering prototype rather than a production or safety-critical system.
+The [design reset on `main`](https://github.com/ctm-26/Road-Kernal/tree/main) documents a smaller proposed build and the lessons from the first attempt. Use the links above to inspect the existing implementation.
 
 ## What the system currently explores
 
